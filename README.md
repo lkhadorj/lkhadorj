@@ -1,9 +1,5 @@
 # Lkhadorj (LK) Lkhagvasuren
 
-**Forward Deployed AI Engineer, Houston, Texas**
-
-I work inside two operating auto transport companies, next to the driver, dispatch and sales. I design, deploy and
-operate the AI systems and software their work runs on.
 
 ## In production
 
